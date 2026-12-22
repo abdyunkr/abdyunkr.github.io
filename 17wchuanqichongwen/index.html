@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17w传奇_重温经典复古传奇_17w传奇电脑版下载</title>
+<meta name="description" content="17w传奇是主打经典复古玩法的传奇类游戏品牌，提供17w传奇电脑版、移动端与私服导航，重温沙巴克攻城的激情。">
+<meta name="keywords" content="17w传奇,复古传奇,传奇电脑版,沙巴克">
+<link rel="canonical" href="https://www.17wchuqi.com/">
+<meta property="og:title" content="17w传奇_重温经典复古传奇_17w传奇电脑版下载">
+<meta property="og:description" content="17w传奇聚焦经典复古玩法，沙巴克攻城、装备回收、行会争霸一应俱全。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "17w传奇",
+  "url": "https://www.17wchuqi.com/",
+  "description": "17w传奇是主打经典复古玩法的传奇类游戏品牌，提供电脑版、移动端与复古服导航。",
+  "slogan": "重温经典，再战沙城"
+}
+</script>
+<style>
+:root{
+  --brand:#b8322a;
+  --brand-dark:#7d1f19;
+  --brand-light:#e0553f;
+  --gold:#c99a3d;
+  --ink:#1d1f2b;
+  --ink-2:#3a3d4d;
+  --line:#dfd9cf;
+  --bg:#f6f3ee;
+  --bg-2:#ffffff;
+  --muted:#6d6a66;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(29,31,43,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:1.7rem}
+h3{font-size:1.18rem}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* ===== Header ===== */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,243,238,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1.1rem;max-width:1180px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.25rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(140deg,var(--brand),var(--brand-light));display:grid;place-items:center;color:#fff;font-size:.95rem;box-shadow:0 4px 12px rgba(184,50,42,.35)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  font-size:.95rem;padding:.5rem .85rem;cursor:pointer
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand);color:#fff}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#2a1210 0%,#5d1f18 45%,#8a2c22 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(201,154,61,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding:3.2rem 1.1rem 3.4rem;max-width:1180px;margin:0 auto}
+.hero h1{font-size:2.35rem;margin-bottom:.5rem;text-shadow:0 3px 16px rgba(0,0,0,.35)}
+.hero .lead{color:#f3e6dd;font-size:1.05rem;max-width:34rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.4rem}
+.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.28rem .8rem;font-size:.84rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;font:inherit;
+  border-radius:11px;padding:.72rem 1.35rem;font-weight:700;transition:transform .18s,box-shadow .18s,background .18s
+}
+.btn-primary{background:var(--gold);color:#2a1210;box-shadow:0 8px 20px rgba(201,154,61,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(201,154,61,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-art{position:relative}
+.hero-art img{border-radius:18px;box-shadow:0 18px 46px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18)}
+.hero-tag{
+  position:absolute;bottom:-14px;left:-10px;background:var(--bg-2);color:var(--brand-dark);
+  padding:.5rem .9rem;border-radius:12px;font-size:.85rem;font-weight:700;box-shadow:var(--shadow)
+}
+
+/* ===== Section base ===== */
+section{padding:3rem 0}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--brand);font-weight:700;font-size:.88rem;letter-spacing:2px;margin-bottom:.3rem}
+.sec-head p{color:var(--muted);margin-bottom:0}
+.alt{background:var(--bg-2)}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.alt .card{background:var(--bg)}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cbb9a4}
+.card h3{color:var(--brand-dark)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.icon-dot{width:38px;height:38px;border-radius:11px;background:linear-gradient(140deg,var(--brand),var(--brand-light));display:grid;place-items:center;color:#fff;font-weight:800;margin-bottom:.8rem}
+
+/* ===== feature list ===== */
+.feature-row{display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
+.feature-row.reverse{flex-direction:row-reverse}
+.feature-media{flex:1 1 320px}
+.feature-media img{border-radius:16px;box-shadow:var(--shadow)}
+.feature-text{flex:1 1 320px}
+.feature-text h3{font-size:1.3rem}
+.feature-text ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2)}
+.feature-text li{margin-bottom:.35rem;font-size:.95rem}
+
+/* ===== Tabs / filter ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.search-box{display:flex;flex:1 1 240px;gap:.5rem}
+.search-box input{
+  flex:1;border:1px solid var(--line);background:var(--bg-2);border-radius:10px;
+  padding:.6rem .85rem;font:inherit;color:var(--ink)
+}
+.search-box input:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.chip{
+  border:1px solid var(--line);background:var(--bg-2);color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font:inherit;font-size:.9rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.srv-card{display:flex;flex-direction:column;gap:.55rem}
+.srv-top{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.srv-name{font-weight:800;color:var(--brand-dark)}
+.srv-tag{font-size:.75rem;background:#f0e4d3;color:#7d5a20;border-radius:6px;padding:.12rem .5rem}
+.srv-meta{font-size:.86rem;color:var(--muted)}
+.srv-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.mini-btn{border:1px solid var(--line);background:transparent;border-radius:9px;padding:.35rem .7rem;font:inherit;font-size:.85rem;cursor:pointer;transition:all .18s;color:var(--ink-2)}
+.mini-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn.active{background:#1f5f43;color:#fff;border-color:#1f5f43}
+.mini-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand)}
+.note{font-size:.86rem;color:var(--muted);margin-top:.8rem}
+.empty{padding:1.5rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== Timeline / news ===== */
+.news-list{display:grid;gap:1rem}
+.news-item{display:flex;gap:1rem;padding:1.1rem;background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);transition:box-shadow .2s,transform .2s}
+.news-item:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.news-date{flex:0 0 74px;text-align:center;background:linear-gradient(150deg,var(--brand),var(--brand-dark));color:#fff;border-radius:11px;padding:.5rem .2rem;height:fit-content;font-weight:800;line-height:1.2}
+.news-date span{display:block;font-size:.74rem;font-weight:400;opacity:.88}
+.news-body h3{margin-bottom:.25rem;font-size:1.05rem}
+.news-body p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* ===== FAQ ===== */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-2);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.94rem;color:var(--ink-2)}
+
+/* ===== Stats ===== */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:linear-gradient(160deg,#fff,#f2ece2);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* ===== CTA band ===== */
+.cta-band{
+  background:linear-gradient(120deg,#2a1210,#7d1f19);color:#fff;border-radius:20px;
+  padding:2.2rem 1.6rem;display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+  box-shadow:0 18px 44px rgba(125,31,25,.32)
+}
+.cta-band h2{margin-bottom:.3rem;color:#fff}
+.cta-band p{margin:0;color:#f0ded4;max-width:36rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark)}
+
+/* ===== Footer ===== */
+.site-foot{background:#1d1f2b;color:#c9c6c1;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-foot h3{color:#fff;font-size:1rem}
+.site-foot a{color:#c9c6c1;font-size:.9rem;display:inline-block;padding:.15rem 0}
+.site-foot a:hover{color:var(--gold)}
+.site-foot ul{list-style:none;padding:0;margin:0}
+.foot-bottom{border-top:1px solid #34374a;margin-top:1.6rem;padding-top:1rem;font-size:.84rem;color:#8f8c93;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* ===== Floating ===== */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(184,50,42,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:80;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 12px 30px rgba(0,0,0,.3)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;padding:2.4rem 1.1rem 2.8rem}
+  .hero h1{font-size:2rem}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.98rem}
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--bg-2);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.6rem 1.1rem 1rem;gap:.2rem}
+  .main-nav a{padding:.6rem .7rem}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  h2{font-size:1.4rem}
+  .hero h1{font-size:1.72rem}
+  .feature-row,.feature-row.reverse{flex-direction:column}
+  .cta-band{padding:1.6rem 1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .news-item{flex-direction:column}
+  .news-date{flex:none;width:82px;display:flex;gap:.4rem;align-items:baseline;justify-content:center}
+  .news-date span{display:inline}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="head-inner">
+    <a class="logo" href="#top" aria-label="17w传奇首页">
+      <span class="logo-mark" aria-hidden="true">17w</span>
+      <span>17w传奇</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">核心玩法</a></li>
+        <li><a href="#servers">复古服导航</a></li>
+        <li><a href="#guild">行会与攻城</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">下载入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badges">
+          <span class="badge">经典 176 复古系</span>
+          <span class="badge">电脑版与移动端互通</span>
+          <span class="badge">2026 冬季版本</span>
+        </div>
+        <h1>17w传奇 · 重温经典的复古传奇</h1>
+        <p class="lead">17w传奇以“轻负担、重操作、真社交”为坚持，把沙巴克攻城、装备回收、行会争霸这些老玩家最熟悉的记忆重新洗干净。从新手村的第一次挥砍，到攻沙之夜的旗帜升起，17w传奇希望每一个夜晚都值得上线。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#servers">选择复古服务器</a>
+          <a class="btn btn-ghost" href="#join">获取电脑版下载指引</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="17w传奇复古传奇游戏场景，玩家在沙巴克城门前集结准备攻城" width="900" height="600" loading="eager">
+        <span class="hero-tag">攻沙之夜 · 每晚 20:00</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">核心玩法</div>
+        <h2>17w传奇的四种坚持</h2>
+        <p>复古不是把老内容原样搬回来，而是把当年最让人上头的部分保留下来，把让人疲惫的部分砍掉。17w传奇在数值、节奏与操作手感上做了取舍，让老玩家找回熟悉的味道，也让新玩家一上手就懂。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">壹</div>
+          <h3>经典三职业平衡</h3>
+          <p>战士突进、法师群攻、道士续航，17w传奇在三职业技能循环上重做了十余次，避免单一职业一家独大，组队时每个位置都有存在感。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">贰</div>
+          <h3>公平掉落与回收</h3>
+          <p>普通地图的精英怪同样能出关键装备，装备回收按等级折算材料，不用靠长时间挂机堆数值，18w 条掉落记录每日公开滚动。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">叁</div>
+          <h3>轻量化操作体验</h3>
+          <p>电脑端支持一键技能组合与自动拾取，移动端界面重新排布，单手也能走位。17w传奇电脑版的客户端体积控制在常规家用电脑轻松承载的范围。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">肆</div>
+          <h3>真实行会生态</h3>
+          <p>行会仓库、职位权限、战前布防表全部在线化，攻城指挥可以通过内置地图标记实时喊话，把语音与文字战报留成可回看的记录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="servers">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">复古服导航</div>
+        <h2>17w传奇服务器一览与关键词筛选</h2>
+        <p>不同玩家对复古传奇的期待不一样：有人要极简 176，有人喜欢高爆率，有人只想在深夜找一个人少的练级场。下面的列表支持按名称搜索与标签筛选，也提供点赞与收藏，方便你标记想去的服务器。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="srvSearch" placeholder="搜索服务器名称或标签，例如：176、高爆、怀旧" aria-label="搜索17w传奇服务器">
+        </div>
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="176" aria-pressed="false">176 复古</button>
+        <button class="chip" data-tag="高爆" aria-pressed="false">高爆率</button>
+        <button class="chip" data-tag="低消" aria-pressed="false">低消费</button>
+        <button class="chip" data-tag="怀旧" aria-pressed="false">怀旧</button>
+      </div>
+
+      <div class="grid g3" id="srvList">
+        <article class="srv-card card" data-name="17w传奇 · 沙城岁月" data-tags="176 怀旧 低消">
+          <div class="srv-top">
+            <span class="srv-name">17w传奇 · 沙城岁月</span>
+            <span class="srv-tag">176 怀旧</span>
+          </div>
+          <p class="srv-meta">开服：2026-11-28 · 线路：电信双线 · 攻击模式：自由 PK</p>
+          <p class="srv-meta">以最接近原味的装备体系为卖点，技能经验严格按等级段开放，适合想慢慢打的玩家。</p>
+          <div class="srv-actions">
+            <button class="mini-btn like" aria-pressed="false">点赞 <span class="like-count">312</span></button>
+            <button class="mini-btn fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="srv-card card" data-name="17w传奇 · 星火高爆" data-tags="高爆 176">
+          <div class="srv-top">
+            <span class="srv-name">17w传奇 · 星火高爆</span>
+            <span class="srv-tag">高爆率</span>
+          </div>
+          <p class="srv-meta">开服：2026-11-30 · 线路：三线并入 · 装备回收 1:1.4</p>
+          <p class="srv-meta">精英怪刷新间隔缩短，散人玩家三天内可凑齐第一套过渡装备，适合时间碎片化的人群。</p>
+          <div class="srv-actions">
+            <button class="mini-btn like" aria-pressed="false">点赞 <span class="like-count">428</span></button>
+            <button class="mini-btn fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="srv-card card" data-name="17w传奇 · 静夜单机感" data-tags="低消 怀旧">
+          <div class="srv-top">
+            <span class="srv-name">17w传奇 · 静夜单机感</span>
+            <span class="srv-tag">低消费</span>
+          </div>
+          <p class="srv-meta">开服：2026-12-01 · 线路：教育网优化 · 摆摊税率 0</p>
+          <p class="srv-meta">关闭全服喇叭，只保留行会与私聊，夜里上线不被打扰，适合上班族与夜猫党。</p>
+          <div class="srv-actions">
+            <button class="mini-btn like" aria-pressed="false">点赞 <span class="like-count">196</span></button>
+            <button class="mini-btn fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="srv-card card" data-name="17w传奇 · 赤月远征" data-tags="176 高爆">
+          <div class="srv-top">
+            <span class="srv-name">17w传奇 · 赤月远征</span>
+            <span class="srv-tag">176 高爆</span>
+          </div>
+          <p class="srv-meta">开服：2026-12-02 · 线路：移动端优先 · 组队经验 +15%</p>
+          <p class="srv-meta">新版本加入地图事件“赤月潮汐”，每小时触发一次，掉率与参与人数挂钩，鼓励结伴。</p>
+          <div class="srv-actions">
+            <button class="mini-btn like" aria-pressed="false">点赞 <span class="like-count">274</span></button>
+            <button class="mini-btn fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="srv-card card" data-name="17w传奇 · 老友重聚" data-tags="怀旧 低消">
+          <div class="srv-top">
+            <span class="srv-name">17w传奇 · 老友重聚</span>
+            <span class="srv-tag">怀旧</span>
+          </div>
+          <p class="srv-meta">开服：2026-12-03 · 线路：全线路 · 跨服行会战周六晚</p>
+          <p class="srv-meta">为回流老玩家保留“角色档案”机制，凭旧服战绩可领取一次性的纪念外观与补给。</p>
+          <div class="srv-actions">
+            <button class="mini-btn like" aria-pressed="false">点赞 <span class="like-count">351</span></button>
+            <button class="mini-btn fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="srv-card card" data-name="17w传奇 · 天罡合击" data-tags="176 高爆 怀旧">
+          <div class="srv-top">
+            <span class="srv-name">17w传奇 · 天罡合击</span>
+            <span class="srv-tag">综合</span>
+          </div>
+          <p class="srv-meta">开服：2026-12-03 · 线路：双线 · 合击技能可选配</p>
+          <p class="srv-meta">双职业协同合击是重点，适合固定队与情侣组合，17w传奇在技能平衡上做了独立数值表。</p>
+          <div class="srv-actions">
+            <button class="mini-btn like" aria-pressed="false">点赞 <span class="like-count">233</span></button>
+            <button class="mini-btn fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="srvEmpty" hidden>没有匹配的服务器，换个关键词试试，例如“176”或“高爆”。</p>
+      <p class="note" id="srvNote" aria-live="polite">当前展示 6 / 6 个服务器。</p>
+    </div>
+  </section>
+
+  <section id="guild" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">行会与攻城</div>
+        <h2>攻沙之夜，为什么还值得守着</h2>
+        <p>沙巴克攻城是很多玩家留在 17w传奇的唯一理由。这里没有自动战斗替你把胜负结算掉，城墙怎么摆、法师站位在哪、道士的毒什么时候铺，都要有人在频道里喊出来。</p>
+      </div>
+      <div class="feature-row">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="17w传奇行会成员在沙巴克城外集结，准备进行攻城战" width="900" height="600" loading="lazy">
+        </div>
+        <div class="feature-text">
+          <h3>把指挥权交回给玩家</h3>
+          <p>17w传奇在攻沙玩法里上线了“战前布防表”：行会会长可以提前标注城门、复活点与补给位，成员上线时自动看到自己的责任区域。战报会在结束后生成回看链接，谁守下了那次关键反推，一目了然。</p>
+          <ul>
+            <li>攻城时间固定，避免临时拉人的混乱；</li>
+            <li>行会贡献与个人战功分开统计，不鼓励单人刷分；</li>
+            <li>失败方也有参与奖励与复盘数据，不打无意义的消耗战。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid g3" style="margin-top:2rem">
+        <article class="card">
+          <h3>行会仓库权限分级</h3>
+          <p>从“试用成员”到“副会长”，每一档的解封权限都能单独勾选，贵重物品出库会留痕并推送到行会日志，减少内部纠纷。</p>
+        </article>
+        <article class="card">
+          <h3>跨服行会战</h3>
+          <p>周六晚八点开启跨服行会战，来自不同线路的行会按积分分组匹配，赛事结果会进入 17w传奇季度榜单。</p>
+        </article>
+        <article class="card">
+          <h3>新人扶持机制</h3>
+          <p>新加入行会的成员可获得一次性的练级补给与带练名额，会长与老成员带新有额外贡献值，让行会真正愿意带人。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">动态资讯</div>
+        <h2>17w传奇近期动态与版本解析</h2>
+        <p>版本节奏、开服计划与平衡性调整都集中在这里。我们尽量用平常话讲清楚改动会带来什么变化，而不是只贴一串数字。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12<span>月</span>03</div>
+          <div class="news-body">
+            <h3>冬季版本“霜火”上线：冻结被削弱，道士召唤续航增强</h3>
+            <p>本次调整把控制类技能的持续时间压缩了约 15%，同时提高了道士召唤兽的生存系数。对于习惯团战推进的玩家，这意味着前排能多活几秒，走位容错也随之提高。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11<span>月</span>30</div>
+          <div class="news-body">
+            <h3>电脑版客户端优化：启动耗时下降，窗口化更稳定</h3>
+            <p>17w传奇电脑版在 4.2 版本中重构了资源加载流程，常规配置电脑的首次启动时间明显缩短，多开时窗口切换不再出现卡顿，挂机党可以放心把游戏放后台。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11<span>月</span>28</div>
+          <div class="news-body">
+            <h3>“沙城岁月”开服三日数据：攻沙参与率创新高</h3>
+            <p>开服首个攻城夜有超过两百个行会报名，城内持续战斗时长中位数达到 42 分钟。运营方公布，后续将增加城门外围的临时补给点，减少长时间拉扯带来的疲劳。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11<span>月</span>25</div>
+          <div class="news-body">
+            <h3>装备回收价格联动机制说明</h3>
+            <p>为避免某类装备集中抛售导致价格崩塌，17w传奇引入分时段回收系数，价格曲线会在服务器面板中实时可见，玩家可以自己判断什么时候出手更合适。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11<span>月</span>21</div>
+          <div class="news-body">
+            <h3>移动端界面改版：单手操作与拾取面板重排</h3>
+            <p>移动端将攻击、走位、拾取的按键区域重新划分，把高频操作收拢到拇指可及的范围，并在设置中加入“仅显示可拾取物”的选项，屏幕更干净。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="data">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">数据概览</div>
+        <h2>17w传奇的整体运行情况</h2>
+        <p>下面的数字是 2026 年 12 月初的统计口径，用于帮助你判断当前服务器的活跃氛围与社群规模。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>6</b><span>在运营复古服务器</span></div>
+        <div class="stat"><b>42.6万</b><span>注册玩家累计</span></div>
+        <div class="stat"><b>1.8万</b><span>日均同时在线</span></div>
+        <div class="stat"><b>96%</b><span>攻沙参与行会满意度</span></div>
+      </div>
+      <div class="grid g2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>为什么坚持公开掉落记录</h3>
+          <p>17w传奇每天在服务器面板滚动展示掉落与回收流水，玩家可以查到高价值物品的来源。透明不是为了炫耀，而是为了让人相信这个复古传奇能长久玩下去。</p>
+        </article>
+        <article class="card">
+          <h3>关于工作室与恶意挂机</h3>
+          <p>通过行为模型识别固定路线、固定时长的异常角色，命中后先降权限再人工复核。我们希望保护真实玩家的交易环境，让手打出来的装备仍然值钱。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">常见问题</div>
+        <h2>关于 17w传奇 的常见疑问</h2>
+        <p>下面整理了新玩家与回流老玩家最常问到的问题，点击标题即可展开查看。</p>
+      </div>
+      <div title="17w传奇常见问题">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">17w传奇电脑版如何下载与安装？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在浏览器打开官网下载页，按提示选择电脑端安装包即可。安装过程不需要额外组件，安装完成后用手机号或游戏账号登录，即可看到同一账号下的角色与行会信息。若安装受阻，可先关闭安全软件的拦截提示再重试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">电脑版与移动端的角色数据互通吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>17w传奇采用统一账号体系，同一服务器内的角色、背包、行会与仓库数据在两端一致。不同服务器之间数据独立，切换服务器会切换角色，请在登录界面确认当前选中的服务器。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">复古服的“176”与“高爆”有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>“176 复古”更强调装备获取的台阶感，成长节奏偏慢，适合愿意按部就班推进的玩家；“高爆”则提高精英怪与首领的产出频率，缩短中期装备积累时间，适合碎片时间多的散人。两种标签都会在服务器列表中展示，你可以按自己的节奏选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">行会会长长时间不在线，会怎样？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>系统会在会长连续多日未登录后，向副会长发送提醒；若仍未响应，行会管理权限可按预设顺序交接，仓库与日志记录都会保留，不会因为一次交接丢失历史数据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到交易纠纷或疑似外挂，怎么反馈？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>游戏内设置面板提供一键反馈入口，提交时可附带时间与角色名，处理进度会在消息中心推送。涉及交易纠纷的，建议保留聊天与交易流水截图，复核时更有帮助。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="alt">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>今晚八点，回城门口见</h2>
+          <p>选一个喜欢的 17w传奇复古服务器，带上老朋友一起打一场完整的攻城战。装备会掉，名字会留下。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="copyLink">复制官网链接</button>
+          <button class="btn btn-ghost" id="shareTip">分享给好友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>17w传奇</h3>
+        <p style="font-size:.9rem;max-width:26rem">17w传奇是主打经典复古玩法的传奇类游戏品牌，围绕复古传奇、电脑版与移动端互通、沙巴克攻城等核心体验展开，持续为玩家提供稳定的服务器环境与透明的运营记录。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#features">核心玩法</a></li>
+          <li><a href="#servers">复古服导航</a></li>
+          <li><a href="#guild">行会与攻城</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>玩家须知</h3>
+        <ul>
+          <li><a href="#faq">下载与安装说明</a></li>
+          <li><a href="#servers">服务器筛选与收藏</a></li>
+          <li><a href="#guild">攻沙参与规则</a></li>
+          <li><a href="#data">运营数据披露</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 17w传奇 品牌官网 · 复古传奇玩家社区</span>
+      <span>适度游戏益脑，沉迷游戏伤身；抵制不良游戏，拒绝盗版游戏。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#srvList .srv-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('srvSearch');
+  var empty = document.getElementById('srvEmpty');
+  var note = document.getElementById('srvNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var name = (card.dataset.name || '').toLowerCase();
+      var tags = (card.dataset.tags || '');
+      var matchKw = kw === '' || name.indexOf(kw) > -1 || tags.toLowerCase().indexOf(kw) > -1;
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var ok = matchKw && matchTag;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.hidden = shown !== 0;
+    note.textContent = '当前展示 ' + shown + ' / ' + cards.length + ' 个服务器。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('#srvList').forEach(function(list){
+    list.addEventListener('click', function(e){
+      var btn = e.target.closest('.mini-btn');
+      if(!btn) return;
+      if(btn.classList.contains('like')){
+        var countEl = btn.querySelector('.like-count');
+        var liked = btn.classList.toggle('liked');
+        btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        var n = parseInt(countEl.textContent, 10);
+        countEl.textContent = liked ? n + 1 : n - 1;
+        showToast(liked ? '已点赞这个复古服务器' : '已取消点赞');
+      } else if(btn.classList.contains('fav')){
+        var fav = btn.classList.toggle('active');
+        btn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+        btn.textContent = fav ? '已收藏' : '收藏';
+        showToast(fav ? '已加入收藏，可在筛选时快速找回' : '已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'17w传奇', text:'重温经典复古传奇，一起攻沙', url:location.href})
+        .then(function(){ showToast('分享成功'); })
+        .catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('请复制链接后发送给好友，一起上线攻沙');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
